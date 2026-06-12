@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial,
+    sans-serif;
+  background: #f5f7fa;
+}
+
+.page-container {
+  padding: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.section-card {
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1d2129;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #0052d9;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 20px;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0052d9;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #86909c;
+  margin-top: 4px;
+}
+
+.word-cloud-container {
+  width: 100%;
+  height: 400px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 0;
+  color: #86909c;
+}
+
+.empty-state .icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.badge-status {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.badge-pending {
+  background: #fff7e6;
+  color: #d46b08;
+}
+
+.badge-approved {
+  background: #f6ffed;
+  color: #389e0d;
+}
+
+.badge-rejected {
+  background: #fff1f0;
+  color: #cf1322;
+}
+
+.badge-reviewing {
+  background: #e6f7ff;
+  color: #096dd9;
+}
